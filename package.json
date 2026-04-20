@@ -1,0 +1,32 @@
+{
+  "name": "bullmq-job-patterns",
+  "version": "1.0.0",
+  "description": "Production-tested BullMQ patterns: retry with backoff, scheduled sweeps, webhook delivery, rate limiting, priority queues",
+  "type": "module",
+  "scripts": {
+    "retry": "tsx src/patterns/retry-with-backoff.ts",
+    "sweep": "tsx src/patterns/scheduled-sweep.ts",
+    "webhook": "tsx src/patterns/webhook-delivery.ts",
+    "rate-limit": "tsx src/patterns/rate-limited-worker.ts",
+    "priority": "tsx src/patterns/priority-queue.ts"
+  },
+  "keywords": [
+    "bullmq",
+    "redis",
+    "job-queue",
+    "worker",
+    "background-jobs",
+    "patterns",
+    "typescript"
+  ],
+  "author": "AtendIA Tec",
+  "license": "MIT",
+  "dependencies": {
+    "bullmq": "^5.0.0",
+    "ioredis": "^5.4.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
