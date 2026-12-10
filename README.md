@@ -119,6 +119,12 @@ src/
 - Redis 7+
 - TypeScript 5+
 
+## Author
+
+**Gabriel Tavares** — independent penetration tester and security researcher. Web, API and multi-tenant SaaS pentest: [gabrielsec.com](https://gabrielsec.com)
+
+Related writeup (in Portuguese): [Idempotência em jobs assíncronos: 3 padrões + 1 armadilha](https://gabrielsec.com/writeups/bullmq-idempotency-jobs.html)
+
 ## License
 
 MIT -- [AtendIA Tec](https://github.com/atendiatec) 2026
